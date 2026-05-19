@@ -1,0 +1,3 @@
+@echo off
+echo 正在启动 npm run server...
+npm run server

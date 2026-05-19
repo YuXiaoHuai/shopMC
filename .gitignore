@@ -1,0 +1,9 @@
+node_modules/
+dist-electron/
+dist/
+out/
+tmp-unpack/
+data/
+.claude/
+*.log
+.DS_Store
